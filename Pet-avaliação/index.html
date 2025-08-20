@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Pet Virtual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <button id="dark-mode-toggle" class="action-button">Alternar Modo Escuro</button>
+        <h1>Meu Pet Virtual</h1>
+        <p id="pet-level">Nível: 1</p>
+        <div id="speech-bubble" class="speech-bubble"></div>
+        <div class="pet-display-area">
+            <img id="pet-image" src="" alt="Seu Pet Virtual" aria-label="Imagem do pet virtual">
+            <p id="pet-name" class="pet-name">Nicky</p>
+        </div>
+
+        <div class="status-section">
+            <h2>Status do Pet</h2>
+            <div class="status-bar-group" role="group" aria-labelledby="hunger-label">
+                <label id="hunger-label">Fome:</label>
+                <div class="bar-container" aria-live="polite">
+                    <div id="hunger-bar" class="status-bar hunger-bar"></div>
+                    <span id="hunger-text" class="status-text">100%</span>
+                </div>
+            </div>
+            <div class="status-bar-group" role="group" aria-labelledby="happiness-label">
+                <label id="happiness-label">Felicidade:</label>
+                <div class="bar-container" aria-live="polite">
+                    <div id="happiness-bar" class="status-bar happiness-bar"></div>
+                    <span id="happiness-text" class="status-text">100%</span>
+                </div>
+            </div>
+            <div class="status-bar-group" role="group" aria-labelledby="energy-label">
+                <label id="energy-label">Energia:</label>
+                <div class="bar-container" aria-live="polite">
+                    <div id="energy-bar" class="status-bar energy-bar"></div>
+                    <span id="energy-text" class="status-text">100%</span>
+                </div>
+            </div>
+            <div class="status-bar-group" role="group" aria-labelledby="hygiene-label">
+                <label id="hygiene-label">Higiene:</label>
+                <div class="bar-container" aria-live="polite">
+                    <div id="hygiene-bar" class="status-bar hygiene-bar"></div>
+                    <span id="hygiene-text" class="status-text">100%</span>
+                </div>
+            </div>
+            <div class="status-bar-group" role="group" aria-labelledby="health-label">
+                <label id="health-label">Saúde:</label>
+                <div class="bar-container" aria-live="polite">
+                    <div id="health-bar" class="status-bar health-bar"></div>
+                    <span id="health-text" class="status-text">100%</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="actions-section">
+            <h2>Ações</h2>
+            <div class="action-buttons">
+                <button id="feed-btn" class="action-button" tabindex="0">Alimentar</button>
+                <button id="play-btn" class="action-button" tabindex="0">Brincar</button>
+                <button id="clean-btn" class="action-button" tabindex="0">Limpar</button>
+                <button id="sleep-btn" class="action-button" tabindex="0">Fazer Dormir</button>
+                <button id="pet-btn" class="action-button" tabindex="0">Acariciar</button>
+                <button id="customize-btn" class="action-button" tabindex="0">Personalizar Pet</button>
+                <button id="mini-game-btn" class="action-button" tabindex="0">Mini-Jogo</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="customize-modal" class="modal">
+        <div class="modal-content">
+            <h2>Personalizar Pet</h2>
+            <input type="text" id="pet-name-input" placeholder="Nome do Pet" aria-label="Digite o nome do pet">
+            <select id="pet-type" aria-label="Escolha o tipo de pet">
+                <option value="cat">Gato</option>
+                <option value="dog">Cachorro</option>
+            </select>
+            <select id="background-theme" aria-label="Escolha o tema de fundo">
+                <option value="park">Parque</option>
+                <option value="beach">Praia</option>
+                <option value="space">Espaço</option>
+            </select>
+            <button id="save-pet-btn" class="action-button">Salvar</button>
+        </div>
+    </div>
+
+    <div id="mini-game-modal" class="modal">
+        <div class="modal-content">
+            <h2>Mini-Jogo: Pegar a Bola</h2>
+            <canvas id="mini-game-canvas" width="300" height="200"></canvas>
+            <p>Pontuação: <span id="mini-game-score">0</span></p>
+            <button id="start-game-btn" class="action-button">Iniciar Jogo</button>
+            <button id="close-game-btn" class="action-button">Fechar</button>
+        </div>
+    </div>
+
+    <div id="message-box" class="modal">
+        <div class="modal-content">
+            <p id="message-text"></p>
+            <button id="close-message-btn" class="action-button">Fechar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
